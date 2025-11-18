@@ -1,0 +1,57 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# ---- Environment variables ----
+.env
+.env.*
+*.env
+
+# ---- VSCode ----
+.vscode/
+*.code-workspace
+
+# ---- Mac/Linux/Windows OS junk ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs ----
+*.log
+
+# ---- Cache ----
+.cache/
+pip-wheel-metadata/
+pip-log.txt
+
+# ---- Build / Distribution ----
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---- Jupyter Notebook ----
+.ipynb_checkpoints/
+
+# ---- LangChain Cache ----
+.langchain_cache/
+langchain.db
+
+# ---- Pinecone cache (if any future local use) ----
+.pinecone/
+
+# ---- Uploaded / Input files ----
+documents/
+*.txt~
+*.tmp
+
+# ---- IDE ----
+.idea/
+
