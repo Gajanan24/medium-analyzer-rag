@@ -42,6 +42,7 @@ if __name__ == "__main__":
 
     result = retrival_chain.invoke(input={"input": query})
 
+
     print(result)
 
 
